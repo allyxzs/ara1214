@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="system-ui,sans-serif">
+<rect width="960" height="540" rx="24" fill="#160b28"/>
+<text x="70" y="40" fill="#f3eaff" font-size="24" font-weight="700">ARA 1214 · Stock Simulator — Safe</text>
+<text x="70" y="62" fill="#cbb8e8" font-size="14">Recommended scenario · 30 days · service 100.0% · total cost 502.16</text>
+<line x1="70" y1="70.0" x2="930" y2="70.0" stroke="#ffffff" stroke-opacity="0.12"/><text x="60" y="74.0" fill="#cbb8e8" font-size="13" text-anchor="end">296</text><line x1="70" y1="172.5" x2="930" y2="172.5" stroke="#ffffff" stroke-opacity="0.12"/><text x="60" y="176.5" fill="#cbb8e8" font-size="13" text-anchor="end">222</text><line x1="70" y1="275.0" x2="930" y2="275.0" stroke="#ffffff" stroke-opacity="0.12"/><text x="60" y="279.0" fill="#cbb8e8" font-size="13" text-anchor="end">148</text><line x1="70" y1="377.5" x2="930" y2="377.5" stroke="#ffffff" stroke-opacity="0.12"/><text x="60" y="381.5" fill="#cbb8e8" font-size="13" text-anchor="end">74</text><line x1="70" y1="480.0" x2="930" y2="480.0" stroke="#ffffff" stroke-opacity="0.12"/><text x="60" y="484.0" fill="#cbb8e8" font-size="13" text-anchor="end">0</text>
+<polygon points="70.0,480.0 70.0,119.4 99.7,179.3 129.3,231.4 159.0,295.3 188.6,368.5 218.3,70.0 247.9,96.6 277.6,152.1 307.2,212.0 336.9,264.2 366.6,328.0 396.2,401.2 425.9,102.7 455.5,129.4 485.2,184.8 514.8,244.8 544.5,296.9 574.1,360.7 603.8,101.1 633.4,135.5 663.1,162.1 692.8,217.6 722.4,277.5 752.1,329.6 781.7,393.5 811.4,133.8 841.0,168.2 870.7,194.8 900.3,250.3 930.0,310.2 930.0,480.0" fill="#c084fc" fill-opacity="0.22"/>
+<polyline points="70.0,119.4 99.7,179.3 129.3,231.4 159.0,295.3 188.6,368.5 218.3,70.0 247.9,96.6 277.6,152.1 307.2,212.0 336.9,264.2 366.6,328.0 396.2,401.2 425.9,102.7 455.5,129.4 485.2,184.8 514.8,244.8 544.5,296.9 574.1,360.7 603.8,101.1 633.4,135.5 663.1,162.1 692.8,217.6 722.4,277.5 752.1,329.6 781.7,393.5 811.4,133.8 841.0,168.2 870.7,194.8 900.3,250.3 930.0,310.2" fill="none" stroke="#c084fc" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="70.0,169.4 99.7,144.5 129.3,188.0 159.0,122.8 188.6,70.0 218.3,287.4 247.9,330.9 277.6,169.4 307.2,144.5 336.9,188.0 366.6,122.8 396.2,70.0 425.9,287.4 455.5,330.9 485.2,169.4 514.8,144.5 544.5,188.0 574.1,122.8 603.8,70.0 633.4,287.4 663.1,330.9 692.8,169.4 722.4,144.5 752.1,188.0 781.7,122.8 811.4,70.0 841.0,287.4 870.7,330.9 900.3,169.4 930.0,144.5" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="7 6" stroke-linejoin="round"/>
+<text x="70" y="518" fill="#cbb8e8" font-size="13">day 1</text>
+<text x="930" y="518" fill="#cbb8e8" font-size="13" text-anchor="end">day 30</text>
+<line x1="600" y1="76" x2="634" y2="76" stroke="#c084fc" stroke-width="3.5"/>
+<text x="642" y="81" fill="#f3eaff" font-size="14">inventory (units, left axis)</text>
+<line x1="600" y1="102" x2="634" y2="102" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="642" y="107" fill="#f3eaff" font-size="14">daily demand (own scale)</text>
+</svg>
